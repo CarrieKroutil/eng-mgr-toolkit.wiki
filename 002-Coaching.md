@@ -14,6 +14,15 @@ Coaching, is different than mentoring and training, but how?
 1. Doesn't provide all answers, but rather is about starting conversations and listening
 1. Not ideal for every situation
 
+# Coaching Process
+
+1. Principle of discovery
+1. Coachee's perspective
+1. Current situation vs. ideal situation
+1. Solution discovery
+1. Action plan
+1. Follow-up and support
+
 # Goal Setting Strategies
 
 Goal setting might feel disruptive to day-to-day activities, but is the hardest part, and it is key to remember that goal achieving is the bigger reason behind coaching.
@@ -107,6 +116,14 @@ In the last step of the GROW model, the coach checks for commitment and helps th
 # Effective Coaching
 
 Leaders have to wear many hats, like strategist, visionary, problem solver, and attention can get pulled in many directions over a day or even an hour. However, for coaching to be effective, it is crucial to be present and fully engaged so the employee feels that you are focused, interested, and invested.
+
+# Difficult Employees
+
+When coaching difficult employees, it is important to remember to:
+
+- Maintain a positive mindset
+- Try to suspend judgement
+- Give the benefit of the doubt
 
 # Learn More
 
