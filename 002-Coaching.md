@@ -104,6 +104,10 @@ In the last step of the GROW model, the coach checks for commitment and helps th
 14. How will you know when you have been successful?
 15. What will happen (or, what is the cost) if you don’t take action or succeed?
 
+# Effective Coaching
+
+Leaders have to wear many hats, like strategist, visionary, problem solver, and attention can get pulled in many directions over a day or even an hour. However, for coaching to be effective, it is crucial to be present and fully engaged so the employee feels that you are focused, interested, and invested.
+
 # Learn More
 
 - Watch LinkedIn Learning: [Coaching Skills for Leaders and Managers](https://www.linkedin.com/learning/coaching-skills-for-leaders-and-managers) by [Sara Canaday](https://saracanaday.com)
