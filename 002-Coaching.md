@@ -10,7 +10,7 @@ Coaching, is different than mentoring and training, but how?
 
 1. Short term (performance improvement) and long term (performance development)
 1. A relationship, and not an event
-1. Formal or informal
+1. Can be formal or informal
 1. Doesn't provide all answers, but rather is about starting conversations and listening
 1. Not ideal for every situation
 
@@ -23,7 +23,17 @@ Goal setting might feel disruptive to day-to-day activities, but is the hardest 
 1. Keep commitment alive.
 1. Remain flexible with your coaching goals.
 
+# Coaching Model
+
+The GROW Model is a common framework used by coaches to structure sessions with employees.
+
+GROW is an acronym that stands for: 
+- **G**oal
+- **R**eality (Current Situation)
+- **O**ptions
+- **W**ill (Way Forward)
+
 # Learn More
 
-- Watch LinkedIn Learning: [Coaching Skills for Leaders and Managers](https://www.linkedin.com/learning/coaching-skills-for-leaders-and-managers)
+- Watch LinkedIn Learning: [Coaching Skills for Leaders and Managers](https://www.linkedin.com/learning/coaching-skills-for-leaders-and-managers) by [Sara Canaday](https://saracanaday.com)
 - Read [The Coaching Habit: Say Less, Ask More & Change the Way You Lead Forever by Michael Bungay Stanier](https://www.amazon.com/Coaching-Habit-Less-Change-Forever/dp/0978440749)
