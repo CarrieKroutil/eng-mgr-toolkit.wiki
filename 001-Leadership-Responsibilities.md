@@ -1,0 +1,3 @@
+What does an engineering leader do? More specifically, what is an engineering manager's responsibilities?
+
+...
