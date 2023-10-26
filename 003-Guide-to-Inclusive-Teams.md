@@ -68,6 +68,91 @@ Next, spend a few minutes and have everybody write two or three of your team val
 - What stands out to you as most important?
 - What’s missing now that you want to be true in the future?
 
+# Access
+
+## Access to Information
+
+Ensure that everybody has the information they need to be successful in their role. 
+
+Knowledge is power, and making sure team members have it sends a signal that they are valued members of the group.
+
+In an effort to reduce meetings or number of attendees, it might be limited to seniority or job function. However a sense of exclusion is written all over that, even if born out of the best intentions.
+
+- What feels like efficiency to you may feel like exclusion to another
+- Build clear processes to keep everyone informed.
+
+Information moves fast, and what's true on Monday might have already changed by Tuesday afternoon. While it might feel like extra effort to keep everybody informed with back-to-back meetings and only 5 minutes to spare, it doesn't have to be. Also important to note that team members shouldn't feel like they can't miss a meeting or they will miss out on information. An effort to keep everybody in the loop can be as simple as taking meeting notes in a public place. That allows for meetings that might have felt exclusive to no longer.
+
+
+Make sure to define the process in how information is communicated, to ensure everybody has the information they need to be successful in their roles. By establishing more transparency and clarity around how information flows, you'll solve both problems - meeting fatigue and exclusion.
+
+Remember, information drives inclusion, which leads back to information sharing.
+
+```mermaid
+flowchart TD
+    B(Information) --> C(Inclusion)
+    C --> B
+```
+
+## Being a part of decisions
+
+Decision by committee or decision by a select few are not ideal. Instead, make sure everyone has the **information they need** to get their job done effectively and ensure everyone is **meaningfully involved** in decision-making.
+
+Bring the full team along in the decision making process so they are in the know, and don't feel left out after the fact when told what a decision was. If not done right, can result in a lot of churn to make decisions stick.
+
+Team members were hired for a reason, and dropping big changes on their laps that impact their role in areas where they could have shared perspectives that can inform on a path forward can bread a sense of resentment. Alternatively, people feel onboard with a decision when they are made transparently. This does not mean every decision has to be reviewed and vetted by every team member - that is not the same. As that can also cause people to be wary of making decisions without all the context.
+
+**Solution:** OVER-COMMUNICATE
+
+- Host team meetings to share where you're at with projects and major team changes.
+- Publish documentation on: 
+    - How decisions are made
+    - When and where to contribute, striving to collect feedback up front
+- Create forums for all ideas to be heard
+
+# Encourage Risk-Taking
+
+Build a strong foundation of psychological safety and trust, by making the team comfortable with taking risks and being vulnerable. 
+
+Establish team norms around disagreements, debates, and feedback. E.g. How to give meaningful feedback during a code review.
+
+Reward venerability and make it clear that it's not something that will be held against them. Model this by sharing personally how you're doing or struggles that you're working through. Then invite others to share, but don't press if they don't feel ready.
+
+Keep an eye out for **labels and generalizations** towards team members as that is an automatic blocker for that person to feel psychologically safe and will stop speaking up. As a manager, strive to take notice when folks are not speaking up.
+
+Make it safer for all people on your team **to take risks**.
+
+# Reward Hard Work
+
+Bring visibility to team members hard work by rewarding with both your words and actions. The things you reward and shine a spotlight on are things that everybody will be aware of and want to do more of.
+
+Reframe the way you talk to ensure everything gets airtime. If something isn't worth discussing, then question if that work should be happening at all.
+
+Meet with team members working on less visible projects. Seek to understand the challenges they face and the wins they are celebrating. Then call it out in larger team meetings to make it clear that it is a priority to you, and should be seen as such to the larger team.
+
+Make it clear: all work is critical to the success of the team.
+
+# Belonging Cues
+
+Belonging cues are ways you can demonstrate to your team that they're part of something special.  
+E.g. Team rituals - something always said at the end of meetings or team logo or monthly team lunch. 
+
+Ensure everyone is on the same page about your mission and strategy.
+
+Thank people for the work they put in and make them feel supported.
+
+# Motivation & Purpose
+
+Motivation can be unlocked by helping people identify their purpose.
+
+Help your team understand their "why" as a team and personally. Watch Simon Sinek's Ted Talk: How great leaders inspire action.
+
+Over-communicate the team's purpose. Also remind them that setbacks and pivots are part of staying in line with our purpose.
+
+As a manager, you should understand what motivates your team members personally. This helps align their work with their motivations.  
+Stay curious and don't judge - their purpose and their why is theirs.
+
+
 # Learn More
 
 - Core page content from LinkedIn Learning: [A Manager's Guide to Inclusive Teams](https://www.linkedin.com/learning/a-manager-s-guide-to-inclusive-teams)
@@ -75,3 +160,5 @@ Next, spend a few minutes and have everybody write two or three of your team val
 - [What Google Learned From Its Quest to Build the Perfect Team](https://www.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html)
 - [Dare to Lead: Brave Work. Tough Conversations. Whole Hearts.](https://www.amazon.com/Dare-Lead-Brave-Conversations-Hearts/dp/0399592520) by [Brené Brown](https://www.amazon.com/Bren%C3%A9-Brown/e/B001JP45BA/ref=dp_byline_cont_book_1)
 - Team values and exercise are from [The Advantage: Why Organizational Health Trumps Everything Else In Business](https://www.amazon.com/Advantage-Organizational-Health-Everything-Business/dp/0470941529) by [Patrick M. Lencioni](https://www.amazon.com/Patrick-M-Lencioni/e/B001ILFMB2/ref=dp_byline_cont_book_1)
+- [The Culture Code: The Secrets of Highly Successful Groups](https://www.amazon.com/Culture-Code-Secrets-Highly-Successful/dp/1847941273)
+- Ted Talk: [How great leaders inspire action by Simon Sinek](https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action)
