@@ -65,8 +65,6 @@ This step in the GROW model helps coaches and employees gain awareness of the cu
 3. How severe/serious/urgent is the situation on a scale of 1 to 10?
 4. Have you already taken any steps toward your goal?
 5. How would you describe what you have done so far?
- Coaching Skills for Leaders and Managers with Sara Canaday
-1 of 3
 6. What have you already tried?
 7. What actions are currently under way?
 8. What is required of you?
@@ -127,5 +125,5 @@ When coaching difficult employees, it is important to remember to:
 
 # Learn More
 
-- Watch LinkedIn Learning: [Coaching Skills for Leaders and Managers](https://www.linkedin.com/learning/coaching-skills-for-leaders-and-managers) by [Sara Canaday](https://saracanaday.com)
+- Core page content from LinkedIn Learning: [Coaching Skills for Leaders and Managers](https://www.linkedin.com/learning/coaching-skills-for-leaders-and-managers) by [Sara Canaday](https://saracanaday.com)
 - Read [The Coaching Habit: Say Less, Ask More & Change the Way You Lead Forever by Michael Bungay Stanier](https://www.amazon.com/Coaching-Habit-Less-Change-Forever/dp/0978440749)
