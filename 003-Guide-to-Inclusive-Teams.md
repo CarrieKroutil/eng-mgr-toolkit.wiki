@@ -37,7 +37,7 @@ A manager needs to set the tone of expectations - but it's the whole teams respo
 
 Build team values with the team so that they are embodied by all.
 
-Four types of values (from The Advantage book):
+Four types of values:
 
 - CORE - Beliefs you've always held as a team
 - Permission to Play - Table stakes for being a part of the team
@@ -70,8 +70,8 @@ Next, spend a few minutes and have everybody write two or three of your team val
 
 # Learn More
 
-- LinkedIn Learning: [A Manager's Guide to Inclusive Teams](https://www.linkedin.com/learning/a-manager-s-guide-to-inclusive-teams)
+- Core page content from LinkedIn Learning: [A Manager's Guide to Inclusive Teams](https://www.linkedin.com/learning/a-manager-s-guide-to-inclusive-teams)
 -  [Leaders Eat Last: Why Some Teams Pull Together and Others Don't](https://www.amazon.com/Leaders-Eat-Last-Together-Others/dp/1591848016) by [Simon Sinek](https://www.amazon.com/Simon-Sinek/e/B002CB2SDC/ref=dp_byline_cont_book_1)
 - [What Google Learned From Its Quest to Build the Perfect Team](https://www.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html)
 - [Dare to Lead: Brave Work. Tough Conversations. Whole Hearts.](https://www.amazon.com/Dare-Lead-Brave-Conversations-Hearts/dp/0399592520) by [Brené Brown](https://www.amazon.com/Bren%C3%A9-Brown/e/B001JP45BA/ref=dp_byline_cont_book_1)
-- Learn how to set team values in [The Advantage: Why Organizational Health Trumps Everything Else In Business](https://www.amazon.com/Advantage-Organizational-Health-Everything-Business/dp/0470941529) by [Patrick M. Lencioni](https://www.amazon.com/Patrick-M-Lencioni/e/B001ILFMB2/ref=dp_byline_cont_book_1)
+- Team values and exercise are from [The Advantage: Why Organizational Health Trumps Everything Else In Business](https://www.amazon.com/Advantage-Organizational-Health-Everything-Business/dp/0470941529) by [Patrick M. Lencioni](https://www.amazon.com/Patrick-M-Lencioni/e/B001ILFMB2/ref=dp_byline_cont_book_1)
