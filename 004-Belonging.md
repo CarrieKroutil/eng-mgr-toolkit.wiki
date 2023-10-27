@@ -123,16 +123,15 @@ How to manage resistance to organizational change to establish belonging.
 
 - Invest in belonging, despite challenges faced.
 - Companies survive by valuing humans.
-- Value the "how" behind the "what".
+- Value the "what" behind the "why".
 
 ## HAND: Hold Accountable
 
 Create a company goal for belonging at all levels. Where do you currently fall for both team and org levels?  
 ![image](https://github.com/CarrieKroutil/eng-mgr-toolkit/assets/11277317/a0022ef1-80f2-4354-b6ff-5f36f16bb50d)
 
-Determine what can be done to address those findings.
+Then determine what can be done to address those findings.
 
 # Learn More
 
-- Content from LinkedIn: [How Managers Create a Culture of Belonging](https://www.linkedin.com/learning/how-managers-create-a-culture-of-belonging/)
-- 
+- Content from LinkedIn: [How Managers Create a Culture of Belonging](https://www.linkedin.com/learning/how-managers-create-a-culture-of-belonging/) by Kimberly Manns, CEO of [H3Diversity](https://h3diversity.com)
