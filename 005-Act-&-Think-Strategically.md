@@ -1,4 +1,5 @@
-Coach to build a strategic muscle and don't just tell your direct reports how to get it done. That does not help them in the long run.
+Coach to build a strategic muscle and don't just tell your direct reports how to get it done.  
+That does not help them in the long run.
 
 To do so, get curious about how they arrived at their decisions and what issues / options they see.  
 When given tools and not answers, they can see first hand how their actions and impact affect others.
@@ -104,6 +105,18 @@ Remember, this is a good thing and means:
 - Healthy discussion
 - Better decisions
 - Greater profits
+
+# Coaching for Strategic Thinking
+
+Internal Signals:
+
+- Observe the data, trends, and signals coming from environment
+- Make trend observation part of the job
+- Clarify what types of data you want
+
+External Signals:
+
+- 
 
 # Learn More
 
