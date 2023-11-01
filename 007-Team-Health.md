@@ -4,4 +4,4 @@ As an engineering leader, your first team needs to be your peers and fellow lead
 
 # Learn More
 
-- ["Team #1" by Patrick Lencioni](https://www.youtube.com/watch?v=BjE_mPoZPSg)
+- YouTube: ["Team #1" by Patrick Lencioni](https://www.youtube.com/watch?v=BjE_mPoZPSg)
