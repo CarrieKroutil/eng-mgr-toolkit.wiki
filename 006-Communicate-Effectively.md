@@ -62,8 +62,15 @@ Requires a leader to drive the focus and create the right space to heal and talk
 
 - Hard to do over zoom as it is beneficial to interrupt the normal day-to-day, but doable.
 
+# How to Success at Hard Conversations
+
+_Coming soon..._ from [Chris Voss: How to Succeed at Hard Conversations | Huberman Lab Podcast](https://www.youtube.com/watch?v=q8CHXefn7B4) RE:
+
+- How to become an expert listener.
+- Key to communication and influence is making the other party feel genuinely heard, and comfortable enough to open up to you.
+
 # Learn More
 
-- YouTube: EntreLeadership - [How to Communicate Effectively to Your Team with Patrick Lencioni](https://www.youtube.com/watch?v=4TiaV1yXMJw)
+- Page summary from YouTube: EntreLeadership - [How to Communicate Effectively to Your Team with Patrick Lencioni](https://www.youtube.com/watch?v=4TiaV1yXMJw)
 - Book: [Death by Meeting: A Leadership Fable... About Solving the Most Painful Problem in Business](https://www.amazon.com/Death-Meeting-Leadership-Solving-Business/dp/0787968056)
 - Book: [The Advantage: Why Organizational Health Trumps Everything Else In Business](https://www.amazon.com/Advantage-Organizational-Health-Everything-Business/dp/0470941529)
