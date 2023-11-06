@@ -20,11 +20,21 @@ Most machines have curl installed by default. To check if this is an option, ope
 - To upload file "hello.txt" to FTP: `curl -u carrie@gmail.com:12345! -T hello.txt ftp://ftp.carriemedia.com`
 - To download that file from FTP: `curl -u carrie@gmail.com:12345! -O ftp://ftp.carriemedia.com/hello.txt`
 
+NOTES: 
+
+- The `-X` or `--requests` option is to specify the request method to use when communicating with an HTTP server.
+- The `-d` or `--data` option is to send data in a POST request. [More examples here](https://www.warp.dev/terminus/curl-post-request)
+
 ## Use Cases
 
 Could use to pull down stats from GitHub or Jira if tools are unavailable.  
 Though, try first to purchase existing tools like [Jellyfish's Team Health](https://jellyfish.co/solutions/team-health) that already connects Jira & GitHub data in a meaningful UX.
 
+### Jira
+
+#Get all Jira tickets from 23-11-01 Done
+curl -X GET "https://carrieJiraSandbox.atlassian.net/rest/api/2/search?jql=assignee%20in%20($JIRA_ID)%20AND%20createdDate%3E%3D%202023-11-01%20AND%20status%20IN%20(Done%2C%20WONTFIX%2C%20Released%2C%20Closed)%20ORDER%20BY%20status%20DESC" \
+-u "carrie@gmail.com:$JIRA_TOKEN" | jq '.total'
 
 # CLIs
 
