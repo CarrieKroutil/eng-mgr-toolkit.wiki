@@ -1,0 +1,72 @@
+As an engineering leader, time is a scarce resource, and any repetitive task should be evaluated and automated as able. 
+
+Below is a high level overview of common automation tools to consider when evaluating how to create a scalable process.  
+Note, examples are using this free online REST API: https://jsonplaceholder.typicode.com.
+
+# Curl
+
+[curl](https://curl.se) is a command-line tool for getting or sending data including files using [URL](https://en.wikipedia.org/wiki/URL) syntax.
+
+Most machines have curl installed by default. To check if this is an option, open a terminal window and try: `curl --help`.
+
+- To pull down response directly into the terminal: `curl https://jsonplaceholder.typicode.com/posts/1`.
+- To download response into a file: `curl -o test.txt https://jsonplaceholder.typicode.com/posts`, note that is for an existing file.
+    - To see the contents of that file: `cat test.txt`.
+- To send data when using a POST: `curl --data "title=Hello&body=Hello world" https://jsonplaceholder.typicode.com/posts`
+- To update data when using a PUT: `curl -X PUT -d "title=Hello" https://jsonplaceholder.typicode.com/posts/3`
+- To delete data using DELETE: `curl -X DELETE https://jsonplaceholder.typicode.com/posts/3`
+- Routes requiring auth use the user flag `curl -u userName:password` syntax: `curl -u carrie:12345 https://xxx`
+- To follow redirects, use the `-L` flag: `curl -L http://google.com` will redirect successfully to https://www.google.com.
+- To upload file "hello.txt" to FTP: `curl -u carrie@gmail.com:12345! -T hello.txt ftp://ftp.carriemedia.com`
+- To download that file from FTP: `curl -u carrie@gmail.com:12345! -O ftp://ftp.carriemedia.com/hello.txt`
+
+## Use Cases
+
+Could use to pull down stats from GitHub or Jira if tools are unavailable.  
+Though, try first to purchase existing tools like [Jellyfish's Team Health](https://jellyfish.co/solutions/team-health) that already connects Jira & GitHub data in a meaningful UX.
+
+
+# CLIs
+
+Command Line Interfaces (CLIs) are useful to interact with third party tools.
+
+- [GitHub CLI](https://cli.github.com) with [commands listed out here](https://cli.github.com/manual).
+
+Example: 
+
+First, you must authenticate...  
+There is a [gh auth login --with-token](https://cli.github.com/manual/gh_auth_login) in the docs that provides an example for reading from a file. 
+
+Or for GitHub Action options, read through https://josh-ops.com/posts/gh-auth-login-in-actions for more options available.
+
+```terminal
+gh auth login --with-token < token.txt
+
+curl -H "Authorization: Bearer $GH_TOKEN" \
+ -s "https://api.github.com/search/issues?q=type:pr+author:$AUTHOR+user:KonaCoder+created:>=2022-07-01" | jq '.total_count'
+```
+
+- `-s` or `--silent` disables the progress meter.
+- `-H` or `--header` is for extra header to include in information sent.
+- `| jq` pretty prints the JSON output, which makes the JSON more readable.
+    - This command saves you time because you no longer need to copy the output and format it in a text editor just to make it more readable.
+    - Learn more about `jq` via their manual: https://jqlang.github.io/jq/manual or this helpful blog: https://codehannah.nyc/posts/jq.
+    - By appending the jq command we can ask to only look at the contents of the "total_count" key: `| jq '.total_count'`.
+
+
+
+ 
+
+# Ansible
+
+[Ansible](https://www.ansible.com) can help you demonstrate value and deliver efficiencies for your organization.
+
+It is an open source, command-line IT automation software application written in Python. It can configure systems, deploy software, and orchestrate advanced workflows to support application deployment, system updates, and more.
+
+# Terraform
+
+Automate infrastructure on any cloud with [Terraform](https://www.terraform.io).
+
+## Use Cases
+
+Could create consistent Datadog [monitors](https://registry.terraform.io/providers/DataDog/datadog/latest/docs/resources/monitor) across teams. Great blog article showing how to do this by [Datadog here](https://www.datadoghq.com/blog/managing-datadog-with-terraform).
