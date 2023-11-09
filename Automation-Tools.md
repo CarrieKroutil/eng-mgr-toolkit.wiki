@@ -63,8 +63,30 @@ curl -H "Authorization: Bearer $GH_TOKEN" \
     - Learn more about `jq` via their manual: https://jqlang.github.io/jq/manual or this helpful blog: https://codehannah.nyc/posts/jq.
     - By appending the jq command we can ask to only look at the contents of the "total_count" key: `| jq '.total_count'`.
 
+# GitHub Actions
 
+Add automation into the pipeline workflow like labeling PRs based on # of files changed and # of lines affected. 
 
+For example, using https://github.com/marketplace/actions/pull-request-size-labelling and adding a yaml file at the root of a repo: `~/.github/workflows/pr_size_labeling.yml` with the following contents:
+
+```
+name: "Pull Request Size Labelling"
+on:
+  pull_request:
+    types:
+      - opened
+      - reopened
+      - synchronize
+jobs:
+  addLabels:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: JoshwJB/pull-request-size-labelling-probot@v1.2.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.API_CALLS_TOKEN }}
+```
+
+Labels will be applied to PRs as a result that helps in coaching engineers on working iteratively via surfacing this data in a meaningful way.  
  
 
 # Ansible
