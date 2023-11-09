@@ -17,8 +17,8 @@ Most machines have curl installed by default. To check if this is an option, ope
 - To delete data using DELETE: `curl -X DELETE https://jsonplaceholder.typicode.com/posts/3`
 - Routes requiring auth use the user flag `curl -u userName:password` syntax: `curl -u carrie:12345 https://xxx`
 - To follow redirects, use the `-L` flag: `curl -L http://google.com` will redirect successfully to https://www.google.com.
-- To upload file "hello.txt" to FTP: `curl -u carrie@gmail.com:12345! -T hello.txt ftp://ftp.carriemedia.com`
-- To download that file from FTP: `curl -u carrie@gmail.com:12345! -O ftp://ftp.carriemedia.com/hello.txt`
+- To upload file "hello.txt" to FTP: `curl -u name@example.com:12345! -T hello.txt ftp://ftp.carriemedia.com`
+- To download that file from FTP: `curl -u name@example.com:12345! -O ftp://ftp.carriemedia.com/hello.txt`
 
 NOTES: 
 
@@ -32,9 +32,14 @@ Though, try first to purchase existing tools like [Jellyfish's Team Health](http
 
 ### Jira
 
+Create PAT (Personal Access Token) via https://id.atlassian.com/manage-profile/security/api-tokens page.
+
 #Get all Jira tickets from 23-11-01 Done
+
+``` terminal
 curl -X GET "https://carrieJiraSandbox.atlassian.net/rest/api/2/search?jql=assignee%20in%20($JIRA_ID)%20AND%20createdDate%3E%3D%202023-11-01%20AND%20status%20IN%20(Done%2C%20WONTFIX%2C%20Released%2C%20Closed)%20ORDER%20BY%20status%20DESC" \
--u "carrie@gmail.com:$JIRA_TOKEN" | jq '.total'
+-u "name@example.com:$JIRA_TOKEN" | jq '.total'
+```
 
 # CLIs
 
