@@ -109,13 +109,19 @@ Labels will be applied to PRs as a result that helps in coaching engineers on wo
 
 Automate things using google drive plugs.
 
-For example, from Google Docs or Sheets --> Extensions --> App Scripts is a fun place to create reusable tasks.
+For example, from Google Docs or Sheets --> Extensions --> [App Scripts](https://script.google.com) is a fun place to create reusable tasks.
 
-Or in Google Docs --> type `@` and there are a plethora of options at your fingertips.  For example:
+- Interesting use case of [Jira REST API in script for Google Sheets here](https://github.com/chrisurban/jira-sprint-reporting/blob/master/general-query.gs).
+
+Or in Google Docs --> type `@` and there are a plethora of options at your fingertips to use [smart ships and building blocks](https://support.google.com/docs/answer/10710316).  For example:
 
 - `@date` to insert a date chip
 - `@name` to insert a person chip
 - `@titleOfMeeting` + tab to create meeting notes for the selected meeting.
+
+Even more advanced option would be to create a [Google App](https://developers.google.com/apps-script/guides/web) to securely pass in a token if shared with others.
+
+- Give this
 
 # Ansible
 
