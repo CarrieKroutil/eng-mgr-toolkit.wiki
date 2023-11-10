@@ -105,6 +105,17 @@ jobs:
 
 Labels will be applied to PRs as a result that helps in coaching engineers on working iteratively via surfacing this data in a meaningful way.  
  
+# Google Tools
+
+Automate things using google drive plugs.
+
+For example, from Google Docs or Sheets --> Extensions --> App Scripts is a fun place to create reusable tasks.
+
+Or in Google Docs --> type `@` and there are a plethora of options at your fingertips.  For example:
+
+- `@date` to insert a date chip
+- `@name` to insert a person chip
+- `@titleOfMeeting` + tab to create meeting notes for the selected meeting.
 
 # Ansible
 
