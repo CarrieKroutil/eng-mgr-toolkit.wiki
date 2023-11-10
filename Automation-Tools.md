@@ -34,12 +34,24 @@ Though, try first to purchase existing tools like [Jellyfish's Team Health](http
 
 Create PAT (Personal Access Token) via https://id.atlassian.com/manage-profile/security/api-tokens page.
 
-#Get all Jira tickets from 23-11-01 Done
+Use that token directly in a curl command as follows to get a specific issue:
 
-``` terminal
-curl -X GET "https://carrieJiraSandbox.atlassian.net/rest/api/2/search?jql=assignee%20in%20($JIRA_ID)%20AND%20createdDate%3E%3D%202023-11-01%20AND%20status%20IN%20(Done%2C%20WONTFIX%2C%20Released%2C%20Closed)%20ORDER%20BY%20status%20DESC" \
--u "name@example.com:$JIRA_TOKEN" | jq '.total'
 ```
+curl --request GET \
+  --url 'https://your-domain.atlassian.net/rest/api/3/issue/{issueIdOrKey}' \
+  --user 'email@example.com:<api_token>' \
+  --header 'Accept: application/json'
+```
+
+or another format (`jq -C` is for colorful JSON output):
+
+```
+curl -u email@example.com:<api_token> https:/your-domain.atlassian.net/rest/api/3/issue/FAM-493 | jq -C
+```
+
+Note: If you want to use that token in code, it will need to be Base64 encoded.
+
+Check out a ton more [jira shell script ideas here](https://github.com/sparxsys/jira-shell-scripts)!
 
 # CLIs
 
