@@ -18,8 +18,8 @@ Improve your life by typing less and finding things faster!
 
 # How to Search Emojis in Slack
 
-In Slack's search bar, use the `has:` keyword + `:emoji:` to search for messages you wanted to recall quickly. For example, `has::pushpin:` will pull up all the messages where I have added a 📌 emoji to take action on when able. Some other useful examples are adding 👀 to messages that need more time.
+In Slack's search bar, use the `hasmy:` keyword + `:emoji:` to search for messages you wanted to recall quickly. For example, `hasmy::pushpin:` will pull up all the messages where I have added a 📌 emoji to take action on when able. Some other useful examples are adding 👀 to messages that need more time.
 
 Through the UI, you can also click the Reactions drop-down after performing a search, then select a reaction below for you to filter results.
 
-To filter to just your emoji reactions, use `hasmy::eyes:` to see all things you want to re-read in more detail.
+To filter to by emoji reactions from all users, use `has::eyes:` to see all folks might want to read in more detail.
