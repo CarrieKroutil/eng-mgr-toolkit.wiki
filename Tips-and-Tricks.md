@@ -22,3 +22,4 @@ In Slack's search bar, use the `has:` keyword + `:emoji:` to search for messages
 
 Through the UI, you can also click the Reactions drop-down after performing a search, then select a reaction below for you to filter results.
 
+To filter to just your emoji reactions, use `hasmy::eyes:` to see all things you want to re-read in more detail.
