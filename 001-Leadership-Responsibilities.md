@@ -15,3 +15,5 @@ What are some great resources to learn how to be a great leader?
     - [System Design Interview Course](https://www.tryexponent.com/courses/system-design-interview)
 - [PlatoHQ](https://www.platohq.com) offers great [events](https://www.platohq.com/events) and [mentorship](https://www.platohq.com/mentors) opportunities, plus [free resources](https://www.platohq.com/resources) to learn more.
 - Formal online programs to consider - [Engineering Leadership: Cornell Certificate Program](https://ecornell.cornell.edu/certificates/leadership-and-strategic-management/engineering-leadership)
+- LinkedIn Learning is a fantastic resource.
+- GitLab has a great new manager upskilling space in their public handbook.
