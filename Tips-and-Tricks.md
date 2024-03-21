@@ -23,3 +23,9 @@ In Slack's search bar, use the `hasmy:` keyword + `:emoji:` to search for messag
 Through the UI, you can also click the Reactions drop-down after performing a search, then select a reaction below for you to filter results.
 
 To filter to by emoji reactions from all users, use `has::eyes:` to see all folks might want to read in more detail.
+
+# How to Delegate
+
+![image](https://github.com/CarrieKroutil/eng-mgr-toolkit/assets/11277317/03e5c52e-e5ae-49bd-bfbc-8e6f397f25cb)
+
+Source: [LinkedIn post by Chris Donnelly](https://www.linkedin.com/posts/donnellychris_start-delegating-like-a-fortune-500-ceo-activity-7128366546296401922-GWN7)
