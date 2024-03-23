@@ -2,19 +2,50 @@
 
 Create a document for yourself and encourage your direct reports to do so, titled "My Brag List".
 
-It is essential to keep a list of note-worthy behaviors and actions to use as evidence and show results in future promotion proposals as well as to recall for resume updates.
+It is essential to keep a list of note-worthy behaviors and actions to use as evidence, show results in future promotion proposals, recall for review time, and even resume updates.
 
 # Keep Email Organized
 
-As an leader, it is crucial to stay organized with incoming email and respond in a timely fashion.
+Staying organized with incoming emails and responding promptly is important as a leader.
 
-[] TODO: Share how to use labels and filters to keep on top of gmail.
+> **Pro Tip:** Do not use email as a stressful to-do list.
 
-# Create Chrome Hot Keys
+1. Block off time on your calendar daily to review emails. 
+1. Organize incoming emails using a meaningful system.
+    - In Gmail, use labels to categorize emails, with rules in place to skip the inbox and/or mark them as read when able.
+1. When action is needed on an email: 
+    - Create a calendar block for the time needed to accomplish the task in the future and copy/paste the email text for context.
+    - Respond to the email that you will get back to them when it is scheduled.
+        - If you need to move the calendar event, quickly let the recipient(s) know and set the new expectation. 
+    - Mark read/archive and move on to the next item.
 
-Improve your life by typing less and finding things faster!
+Learn more: [Ditch Your To-Do List and Do This Instead | Sam Corcos | The Tim Ferriss Show](https://www.youtube.com/watch?v=UneF4tCVHFk)
 
-[] TODO: Coming soon...
+# Custom Chrome Search Engine 
+
+Improve your life by typing less and locating things faster in Chrome!
+
+## Setup
+
+1. Click the three dots expansion menu in the upper right corner of Google Chrome.
+1. Open the Settings menu.
+1. Select Search engine.
+1. Click Manage search engines and site search to expand.
+1. Click Add next to Site search. 
+1. Fill in the following:
+    - Search engine: Google Drive
+    - Shortcut: gd
+    - URL with %s in place of query: https://drive.google.com/drive/search?q=%s
+1. Click Add.
+ 
+## How to Use
+
+To perform a search using the newly added search engine:
+
+1. Click on Chrome's URL.
+1. Type the shortcut followed by a space or a tab, depending on your preferred Keyboard shortcut setup.
+1. Type any keyword you want to search for and hit enter.
+
 
 # How to Search Emojis in Slack
 
@@ -29,3 +60,5 @@ To filter to by emoji reactions from all users, use `has::eyes:` to see all folk
 ![image](https://github.com/CarrieKroutil/eng-mgr-toolkit/assets/11277317/03e5c52e-e5ae-49bd-bfbc-8e6f397f25cb)
 
 Source: [LinkedIn post by Chris Donnelly](https://www.linkedin.com/posts/donnellychris_start-delegating-like-a-fortune-500-ceo-activity-7128366546296401922-GWN7)
+
+Learn more: [10x Delegation](https://tim.blog/2023/09/20/sam-corcos/)
