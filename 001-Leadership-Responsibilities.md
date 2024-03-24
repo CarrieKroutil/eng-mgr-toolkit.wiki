@@ -1,3 +1,13 @@
+Per [Simon Sinek here](https://www.youtube.com/watch?v=RyTQ5-SQYTo), good leaders should -
+
+> A leader is not about being in charge but rather taking care of the people in your charge.
+
+> When things go right, you give away all the credit.
+
+> When things go wrong, you take all the responsibility, yet instead of taking over - you say, "Try again".
+
+> When your people have performance problems, you use empathy and say, "Are you OK? I'm worried about you. What's going on?".
+
 What does an engineering leader do? More specifically, what is an engineering manager's responsibilities?
 
 At a high level, it includes the following:
