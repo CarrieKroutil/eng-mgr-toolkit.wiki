@@ -39,6 +39,17 @@ Important that leaders at the top model grace and make it part of the culture.
 
 > "Create the space to experience the grace"
 
+# How to Have Difficult Converstation
+
+1. Don't start with "How are you" as it is not the time for small talk, but rather "Thank you for taking the time to talk to me".
+2. Start with "I need your help ...". 
+    - E.g I need your help knowing what to do about this, or I need your help knowing how to feel about this.
+    - This takes it from opponents to teammates.
+3. Wrap up conversation with "I feel ..." but it has to end with "How about you?". 
+    - E.g. "I feel more settled about this", or "I feel we're headed in a better direction, how about you?"
+    - They might say something or not, but the important part is you left space for them.
+
+
 # Meetings
 
 Some meetings are intentionally short and allow for quick decisions. 
