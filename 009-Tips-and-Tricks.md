@@ -46,7 +46,6 @@ To perform a search using the newly added search engine:
 1. Type the shortcut followed by a space or a tab, depending on your preferred Keyboard shortcut setup.
 1. Type any keyword you want to search for and hit enter.
 
-
 # How to Search Emojis in Slack
 
 In Slack's search bar, use the `hasmy:` keyword + `:emoji:` to search for messages you wanted to recall quickly. For example, `hasmy::pushpin:` will pull up all the messages where I have added a 📌 emoji to take action on when able. Some other useful examples are adding 👀 to messages that need more time.
@@ -62,3 +61,13 @@ To filter to by emoji reactions from all users, use `has::eyes:` to see all folk
 Source: [LinkedIn post by Chris Donnelly](https://www.linkedin.com/posts/donnellychris_start-delegating-like-a-fortune-500-ceo-activity-7128366546296401922-GWN7)
 
 Learn more: [10x Delegation](https://tim.blog/2023/09/20/sam-corcos/)
+
+# Levers: scope, resources, and time
+
+You have three levers that you can adjust in order to find the right compromise with new projects. They are scope, resources, and time. Sometimes you have flexibility over all of them, and sometimes you won’t. Everything is always a trade-off.
+
+1. Scope: The definition of what the project is going to deliver.
+1. Resources: The number of engineers that you are going to assign.
+1. Time: The duration that you have to work on it.
+
+Great article [here](https://www.theengineeringmanager.com/growth/your-levers-scope-resources-and-time/) explaining in more depth.
