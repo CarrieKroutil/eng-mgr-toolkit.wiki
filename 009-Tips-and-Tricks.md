@@ -54,6 +54,21 @@ Through the UI, you can also click the Reactions drop-down after performing a se
 
 To filter to by emoji reactions from all users, use `has::eyes:` to see all folks might want to read in more detail.
 
+# Route Slack Messages to Channel
+
+By using [Reacji Channeler](https://reacji-channeler.builtbyslack.com), Slack can be configured to send messages with a specific emoji to designated channel.
+
+Step 1: 
+
+![image](https://github.com/CarrieKroutil/eng-mgr-toolkit/assets/11277317/bc076ed7-d63c-49fd-9699-595bcdf5e74c)
+![image](https://github.com/CarrieKroutil/eng-mgr-toolkit/assets/11277317/0fe3b34a-ae9b-425f-8b24-4a0a058b0e35)
+
+Step 2: 
+Use emoji anywhere in Slack and watch the message get re-posted.
+
+Interesting use cases: create a slack channel that channels all the “sad” emojis and get a real time feed of all the dumpster fires in the company.
+
+
 # How to Delegate
 
 ![image](https://github.com/CarrieKroutil/eng-mgr-toolkit/assets/11277317/03e5c52e-e5ae-49bd-bfbc-8e6f397f25cb)
