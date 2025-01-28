@@ -86,3 +86,42 @@ You have three levers that you can adjust in order to find the right compromise 
 1. Time: The duration that you have to work on it.
 
 Great article [here](https://www.theengineeringmanager.com/growth/your-levers-scope-resources-and-time/) explaining in more depth.
+
+# Use VSCode Like A Boss
+
+To get multiple cursors in VS Code so you can edit multiple lines at once, follow these steps:
+
+### Option 1: Mouse-Based Selection
+
+Alt + Click (Windows/Linux) or Option + Click (Mac):
+- Hold down the Alt key (or Option on Mac).
+- Click on multiple lines where you want the cursors to appear.
+- You can now edit all those lines at the same time.
+
+### Option 2: Keyboard Shortcuts
+
+Ctrl + Alt + Down/Up (Windows/Linux) or Cmd + Option + Down/Up (Mac):
+- Place your cursor on a line.
+H- old down Ctrl + Alt (or Cmd + Option on Mac) and press the Down Arrow or Up Arrow to add more cursors on consecutive lines.
+
+### Option 3: Select Matching Words/Instances
+
+Select All Matching Words:
+- Select a word or part of the text.
+- Press Ctrl + D (Windows/Linux) or Cmd + D (Mac) repeatedly to select the next occurrence of the text.
+- Once all instances are selected, you can edit them simultaneously.
+
+Select All Matches:
+- Select a word or part of the text.
+- Press Ctrl + Shift + L (Windows/Linux) or Cmd + Shift + L (Mac) to select all matching occurrences in the file.
+
+### Option 4: Use the Command Palette
+
+- Open the Command Palette with Ctrl + Shift + P (Windows/Linux) or Cmd + Shift + P (Mac).
+- Search for Insert Cursor Above or Insert Cursor Below.
+
+### Bonus: Multi-Line Editing with Box Selection
+
+- Hold down the Alt (Windows/Linux) or Option (Mac) key.
+- Drag your mouse to create a vertical box selection.
+- Type to edit all lines within the selection.
