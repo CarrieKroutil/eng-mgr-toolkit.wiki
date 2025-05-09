@@ -108,8 +108,48 @@ Of course, code reviews help us to catch bugs and vulnerabilities before they ca
 
 # Release
 
-- ...
+Outline of a high level overview of release process: 
+
+- Perform a bug hunt as a team prior to launch, ensuring all types of customers and users are tested through all work flows.
+- Deployment steps: release code, include any work around feature flagging, internal release, validation in prod, coordinate w/ Product, etc.
 
 # Post-Release
 
-- ...
+- monitoring
+- communication w/stakeholders (data, product, etc)
+
+# Jira Workflow Tips
+
+Jira is the primary tool for tracking work, ensuring visibility, and aligning team efforts. Effective Jira management keeps the board accurate, helps identify blockers early, and enables seamless collaboration. A daily cadence ensures that tasks are up-to-date and reflects the reality of work being done, which is crucial for team alignment and efficient execution.
+
+This document provides strategies for incorporating Jira management into your daily routine. It emphasizes updating tickets in real-time, reviewing your board at the start and end of each day, and leveraging tools like notifications and dashboards. These practices will help maintain clarity, improve prioritization, and keep everyone aligned on project progress.
+
+> 🗒️ These tips and strategies are intended as guidance to help maintain clear communication, accurate task tracking, and alignment within the team. They are not prescriptive rules. You’re encouraged to adapt these suggestions to your personal workflow as long as they support the broader goals of keeping Jira up-to-date, reflecting the current status of tasks, and providing visibility to the team. If your current approach is effective and meets these objectives, feel free to stick with it!
+
+## Start Your Day with Jira
+
+- Begin each day by reviewing your assigned tickets:
+    - Move tickets to the correct status (e.g., “In Progress,” “Blocked”).
+    - Check for updates, comments, or new assignments.
+- Plan your tasks for the day based on ticket priority. Prioritize getting in flight work to the next step / merged before starting new work.
+
+## Update Tickets as You Work
+
+- Treat ticket updates as part of completing the task.
+- If not captured on the ticket, document intermediate steps, such as pull requests or dependencies, to provide visibility.
+- Transition tickets as soon as they change states (e.g., from “In Progress” to “Code Review”).
+
+## End-of-Day Check-In
+
+- Before wrapping up your workday, take 5-10 minutes to review your Jira board:
+    - Ensure tickets accurately reflect your progress.
+    - Tag stakeholders for any needed follow-ups.
+
+## Use Notifications to Stay Current
+
+- Set up Jira notifications or dashboards to highlight updates on tickets you’re responsible for. Check these as part of your routine (e.g., after lunch or between meetings).
+
+## Tools
+
+- The Your Work page via `../jira/your-work` in Jira is a great resource to see everything that is in flight as well as recent activity that may be relevant to you.
+- Keep your team's sprint dashboard handy as a great place to get an overall view of what’s going on in the current sprint.
