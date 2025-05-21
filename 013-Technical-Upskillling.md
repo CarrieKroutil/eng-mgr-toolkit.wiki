@@ -1,11 +1,3 @@
-# Learning Suggestions
-
-- Review [this guide](https://martinfowler.com/architecture/) on martinfowler.com about software architecture.
-- Go in depth with [How to learn API?](https://newsletter.techworld-with-milan.com/p/how-to-learn-api)
-- [The Odin Project](https://www.theodinproject.com/paths/full-stack-ruby-on-rails) (aka TOP) has a great fullstack course using React & Ruby on Rails. 
-
----
-
 # 🧠 [12-Factor App](https://12factor.net/) Cheat Sheet
 
 A concise guide to building modern, portable, and cloud-native applications.
@@ -26,16 +18,6 @@ A concise guide to building modern, portable, and cloud-native applications.
 | 12 | **Admin Processes**  | Run admin tasks as one-off processes                       | 🛠️ One-off commands for migrations, fixes |
 
 🧩 Designed for portability, scalability, and maintainability across environments.
-
-<details><summary> ✅ .NET-Specific Practices </summary>
-
-- `dotnet publish` for builds  
-- Use Docker or GitHub Codespaces for local/prod parity  
-- Configure with `appsettings.json` + environment variables  
-- Use `dotnet ef database update` as a CI/CD admin process  
-- Use Serilog or built-in logging to log to `Console` 
-
-</details>
 
 ---
 
@@ -242,3 +224,61 @@ A curated list of influential thinkers who shaped software architecture, Agile, 
 
 ---
 
+# 📘 Software Engineering Learning Path & Book List
+
+Upskill in Agile, software architecture, DevOps, microservices, and the .NET ecosystem with this curated, structured reading list. Each book includes a brief explanation of **why it’s valuable**, along with a **suggested order of learning**.
+
+---
+
+🧭 Learning Path Overview:
+
+| Stage | Focus |
+|-------|-------|
+| 1️⃣ Start Here | Agile, Clean Code, and Engineering Culture |
+| 2️⃣ Next Steps | Architecture, Microservices, and Cloud Patterns |
+| 3️⃣ Deepen & Scale | DevOps, DORA Metrics, and Production Systems |
+| 4️⃣ Specialized & Platform | .NET, MassTransit, Refit, AKS, Azure, CI/CD |
+
+1️⃣ Start Here – Core Engineering Mindset & Agile Principles:
+
+| Book | Why / Value |
+|------|-------------|
+| [**The Pragmatic Programmer**](https://pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/) | Timeless guidance on becoming a better, more adaptive engineer—great for instilling habits that scale with you. |
+| [**Clean Code**](https://www.oreilly.com/library/view/clean-code-a/9780136083238/) | A must-read for writing maintainable, readable, and testable code. |
+| [**Extreme Programming Explained**](https://www.amazon.com/Extreme-Programming-Explained-Embrace-Change/dp/0321278658) | Learn how Agile really works, not just in theory. Shows the developer’s role in creating feedback-driven teams. |
+| [**Accelerate**](https://itrevolution.com/products/accelerate) | Evidence-based research behind what makes software teams elite (home of DORA metrics). Start here to understand why DevOps and agility matter. |
+
+2️⃣ Next Steps – Architecture, DDD, and Microservices:
+
+| Book | Why / Value |
+|------|-------------|
+| [**Domain-Driven Design**](https://www.oreilly.com/library/view/domain-driven-design-tackling/0321125215/) — Eric Evans | Understand the philosophy of building systems around the business domain. A foundational book. |
+| [**Implementing Domain-Driven Design**](https://www.oreilly.com/library/view/implementing-domain-driven-design/9780133039900/) — Vaughn Vernon | A more practical, code-heavy take on DDD, excellent for developers. |
+| [**Building Microservices**](https://samnewman.io/books/building_microservices/) — Sam Newman | The microservices bible. Learn how to break down monoliths and handle real-world distributed system challenges. |
+| [**Software Architecture: The Hard Parts**](https://www.oreilly.com/library/view/software-architecture-the/9781492086888/) | A deep dive into architectural trade-offs—essential for scaling decisions. |
+
+3️⃣ Deepen & Scale – DevOps, Observability & Production Readiness:
+
+| Book | Why / Value |
+|------|-------------|
+| [**The Phoenix Project**](https://itrevolution.com/products/the-phoenix-project) | A novel that brings DevOps concepts to life in a business-friendly way. |
+| [**The Unicorn Project**](https://itrevolution.com/products/the-unicorn-project) | A follow-up from the developer's point of view, focused on flow, feedback, and simplicity. |
+| [**Site Reliability Engineering**](https://sre.google/books/) | Learn how high-performing companies operate production systems at scale. |
+| [**Team Topologies**](https://teamtopologies.com/book) | Helps with designing teams to scale software delivery—ideal for leadership and architecture roles. |
+
+4️⃣ Specialized & Platform Topics – .NET, Azure, and Tooling:
+
+| Book | Why / Value |
+|------|-------------|
+| [**Pro ASP.NET Core 7**](https://www.apress.com/book/9781484279565) | One of the best practical guides for ASP.NET Core—from fundamentals to advanced scenarios. |
+| [**Hands-On RESTful APIs with ASP.NET Core 7**](https://www.packtpub.com/product/hands-on-restful-api-design-patterns-and-best-practices/9781803230476) | Learn how to design and build clean, maintainable APIs using modern .NET and async patterns. |
+| [**Cloud Native .NET**](https://www.manning.com/books/cloud-native-net) | Great intro to building cloud-native apps in .NET using DAPR, containers, and MassTransit. |
+| [**Azure for Architects**](https://www.packtpub.com/product/azure-for-architects-third-edition/9781800208294) | Helps you understand when to use App Services vs AKS, hybrid deployments, and security implications. |
+
+🐰 Random Suggestions:
+
+- Review [this guide](https://martinfowler.com/architecture/) on martinfowler.com about software architecture.
+- Go in depth with [How to learn API?](https://newsletter.techworld-with-milan.com/p/how-to-learn-api)
+- [The Odin Project](https://www.theodinproject.com/paths/full-stack-ruby-on-rails) (aka TOP) has a great fullstack course using React & Ruby on Rails. 
+
+---
