@@ -57,7 +57,8 @@ SOLID is a set of five design principles for writing maintainable, scalable, and
 
 <details><summary>  ✅ .NET Tips for Each Principle </summary>
 
-### 🧠 Single Responsibility Principle (SRP)
+🧠 **Single Responsibility Principle (SRP)**
+
 ```csharp
 // ❌ Bad
 public class ReportManager {
@@ -72,7 +73,7 @@ public class ReportSaver { public void Save(string report) { ... } }
 public class ReportEmailer { public void Email(string report) { ... } }
 ```
 
-### 🔐 Open/Closed Principle (OCP)
+🔐 **Open/Closed Principle (OCP)**
 
 ```csharp
 // ✅ Add new strategies without modifying existing code
@@ -88,7 +89,7 @@ public class Checkout {
 }
 ```
 
-### 🔁 Liskov Substitution Principle (LSP)
+🔁 **Liskov Substitution Principle (LSP)**
 
 ``` csharp
 // ✅ Child classes should behave like their parents
@@ -99,7 +100,7 @@ public class Sparrow : Bird { public override void Fly() { ... } }
 
 ```
 
-### ✂️ Interface Segregation Principle (ISP)
+✂️ **Interface Segregation Principle (ISP)**
 
 ``` csharp
 // ❌ Bad: Too much in one interface
@@ -113,7 +114,7 @@ public interface IScanner { void Scan(); }
 public class SimplePrinter : IPrinter { ... }
 ```
 
-### 🔌 Dependency Inversion Principle (DIP)
+🔌 **Dependency Inversion Principle (DIP)**
 
 ``` csharp
 // ✅ Depend on abstractions, use DI
@@ -151,21 +152,21 @@ public class NotificationService {
 
 <details> <summary> Dora What / Why / Tools </summary>
 
-## ✅ DORA in Practice (What to Track)
+✅ DORA in Practice (What to Track):
 
 - 📦 **Deployment Frequency**: CI/CD pipeline metrics, GitHub Actions, or Azure DevOps stats  
 - 🕒 **Lead Time**: Git commit to prod deploy (track via PRs or pipeline timestamps)  
 - ⚠️ **Change Failures**: Tagged incidents, rollbacks, or hotfixes per deploy  
 - 🔧 **Restore Time**: Incident duration logs, alert systems, or postmortem timelines
 
-## 📈 Why Teams Use DORA
+📈 Why Teams Use DORA:
 
 - Aligns engineering with **business outcomes**
 - Supports **data-driven improvement**
 - Enables **comparative benchmarking** across teams
 - Drives a balance of **speed and stability**
 
-## 🛠️ Tools That Support DORA
+🛠️ Tools That Support DORA:
 
 - **Version Control / CI:** GitHub, GitLab Bitbucket Azure DevOps, Jenkins, CircleCI
 - **Observability:** New Relic, Datadog, Honeycomb
@@ -179,7 +180,7 @@ public class NotificationService {
 
 The **Agile Manifesto** is a foundational document for Agile software development, created in 2001 by 17 software practitioners. It emphasizes individuals, working software, collaboration, and adaptability.
 
-## 🧭 4 Core Values
+🧭 4 Core Values:
 
 > "We are uncovering better ways of developing software by doing it and helping others do it."
 
@@ -192,7 +193,7 @@ The **Agile Manifesto** is a foundational document for Agile software developmen
 
 > 💡 Note: This doesn’t mean the items on the right have no value—just that the items on the left are valued more.
 
-## 📜 12 Agile Principles
+📜 12 Agile Principles:
 
 1. **Satisfy the customer** through early and continuous delivery of valuable software.
 2. **Welcome changing requirements**, even late in development.
@@ -207,12 +208,11 @@ The **Agile Manifesto** is a foundational document for Agile software developmen
 11. **Best architectures, requirements, and designs emerge from self-organizing teams.**
 12. **Regularly reflect and adjust** behavior to become more effective.
 
-## 🛠️ Related Resources
+🛠️ Related Resources:
 
 - [Official Agile Manifesto](https://agilemanifesto.org/)
 - [Principles Behind the Manifesto](https://agilemanifesto.org/principles.html)
 - [History of the Agile Manifesto](https://agilemanifesto.org/history.html)
-
 
 ---
 
@@ -220,7 +220,7 @@ The **Agile Manifesto** is a foundational document for Agile software developmen
 
 A curated list of influential thinkers who shaped software architecture, Agile, and modern practices.
 
-## 🧠 Foundational Thinkers & Methodologists
+🧠 Foundational Thinkers & Methodologists:
 
 | Name | Known For | Short Bio |
 |------|-----------|-----------|
@@ -231,7 +231,7 @@ A curated list of influential thinkers who shaped software architecture, Agile, 
 | [**Barry Boehm**](https://en.wikipedia.org/wiki/Barry_Boehm) | Spiral Model, COCOMO | Introduced the Spiral model of software development and contributed to software cost estimation methods. |
 | [**Fred Brooks**](https://en.wikipedia.org/wiki/Fred_Brooks) | *The Mythical Man-Month* | Known for his classic book on software engineering, he coined "No Silver Bullet" and led IBM’s System/360 project. |
 
-## ⚙️ Architecture & Microservices Influencers
+⚙️ Architecture & Microservices Influencers:
 
 | Name | Known For | Short Bio |
 |------|-----------|-----------|
