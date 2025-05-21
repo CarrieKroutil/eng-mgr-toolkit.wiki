@@ -222,6 +222,17 @@ A curated list of influential thinkers who shaped software architecture, Agile, 
 | [**Gregor Hohpe**](https://www.enterpriseintegrationpatterns.com) | Enterprise Integration Patterns | Co-author of *Enterprise Integration Patterns*, he shapes large-scale systems design at Google and AWS. |
 | [**Eric Evans**](https://www.domainlanguage.com) | Domain-Driven Design (DDD) | Coined the term DDD and authored the influential *Domain-Driven Design: Tackling Complexity in the Heart of Software*. |
 
+🧑‍💻 Developer-Centric Influencers & Community Builders:
+
+| Name | Known For | Short Bio |
+|------|-----------|-----------|
+| [**Scott Hanselman**](https://www.hanselman.com/) | .NET, Developer Advocacy | Microsoft developer advocate, educator, and host of *Hanselminutes* podcast. |
+| [**Jeff Atwood**](https://blog.codinghorror.com/) | Stack Overflow, Coding Horror Blog | Co-founder of Stack Overflow and Discourse; strong voice for human-friendly software. |
+| [**Jon Skeet**](https://codeblog.jonskeet.uk/) | Stack Overflow, C# Knowledge | Legendary contributor on Stack Overflow; known for C# deep dives and clear technical writing. |
+| [**Dan North**](https://dannorth.net/) | BDD, Delivery Thinking | Creator of Behavior-Driven Development (BDD); focused on communication and delivery. |
+| [**Charity Majors**](https://charity.wtf/) | Observability, DevOps Culture | Co-founder of Honeycomb.io; outspoken advocate for operability and observability. |
+
+
 ---
 
 # 📘 Software Engineering Learning Path & Book List
@@ -278,6 +289,7 @@ Upskill in Agile, software architecture, DevOps, microservices, and the .NET eco
 🐰 Random Suggestions:
 
 - Review [this guide](https://martinfowler.com/architecture/) on martinfowler.com about software architecture.
+- Read Coding Horror and key blogs like [Falling into the pit of success](https://blog.codinghorror.com/falling-into-the-pit-of-success/).
 - Go in depth with [How to learn API?](https://newsletter.techworld-with-milan.com/p/how-to-learn-api)
 - [The Odin Project](https://www.theodinproject.com/paths/full-stack-ruby-on-rails) (aka TOP) has a great fullstack course using React & Ruby on Rails. 
 
