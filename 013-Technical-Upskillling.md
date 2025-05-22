@@ -198,6 +198,68 @@ The **Agile Manifesto** is a foundational document for Agile software developmen
 
 ---
 
+# 🌐 CNCF Cheat Sheet
+
+The Cloud Native Computing Foundation (CNCF) is an open-source foundation under the Linux Foundation, created to support and promote cloud-native technologies.
+
+🧱 “Cloud native” refers to applications that are:
+
+- Containerized (e.g., Docker)
+- Dynamically orchestrated (e.g., Kubernetes)
+- Microservice-based (modular and loosely coupled)
+- Resilient, scalable, and observable
+
+"Graduated" projects are mature, widely adopted, and have strong community governance.
+
+🚀 Key Graduated Projects:
+
+| Project | Category | What It Does |
+|--------|----------|--------------|
+| [**Kubernetes**](https://kubernetes.io/) | Container Orchestration | Automates deployment, scaling, and management of containerized applications. |
+| [**Prometheus**](https://prometheus.io/) | Monitoring | Metrics-based monitoring system with time-series database and alerting. |
+| [**Envoy**](https://www.envoyproxy.io/) | Service Proxy / Mesh | Modern, high-performance edge and service proxy (used in Istio). |
+| [**etcd**](https://etcd.io/) | Key-Value Store | Consistent and distributed KV store, used as Kubernetes’ backing store. |
+| [**Helm**](https://helm.sh/) | Package Manager | "The apt/yum/homebrew of Kubernetes" – manages K8s apps using charts. |
+| [**containerd**](https://containerd.io/) | Container Runtime | Industry-standard container runtime used by Docker, Kubernetes. |
+| [**CoreDNS**](https://coredns.io/) | DNS | DNS server used in Kubernetes for service discovery. |
+| [**Fluentd**](https://www.fluentd.org/) | Logging | Unified logging layer to collect, transform, and route logs. |
+| [**OpenTelemetry**](https://opentelemetry.io/) | Observability | Standardized framework for tracing, metrics, and logs (successor to OpenTracing). |
+| [**gRPC**](https://grpc.io/) | Communication | High-performance, language-neutral RPC framework. |
+| [**Linkerd**](https://linkerd.io/) | Service Mesh | Lightweight and performant service mesh alternative to Istio. |
+| [**Rook**](https://rook.io/) | Storage Orchestration | Cloud-native storage orchestrator for Ceph and others. |
+| [**Argo**](https://argoproj.github.io/) | CI/CD & Workflows | Kubernetes-native tools for workflows, GitOps, and progressive delivery. |
+| [**Vitess**](https://vitess.io/) | Database | Scalable MySQL clustering system for cloud-native environments. |
+| [**TUF**](https://theupdateframework.io/) | Security | Framework to secure software update systems (used in Docker, PyPI, etc.). |
+| [**Jaeger**](https://www.jaegertracing.io/) | Tracing | Distributed tracing system for monitoring microservices (from Uber). |
+| [**Thanos**](https://thanos.io/) | Monitoring | Highly available Prometheus setup with long-term storage. |
+
+🚀 Why Should Developers Use CNCF Projects?
+
+1. Battle-Tested Tools
+Most CNCF graduated projects (like Kubernetes, Prometheus, Envoy) are used at massive scale by companies like Google, Netflix, and Uber.
+2. Interoperability
+Projects follow open standards and often work well together. E.g.,:
+    - Kubernetes + Prometheus + Fluentd = full observability
+    - Helm for packaging your app on Kubernetes
+3. Community and Governance
+CNCF projects are vendor-neutral and maintained by large communities, which avoids lock-in and fosters transparency.
+4. Production Readiness
+Graduated CNCF projects meet rigorous criteria for security, maintainability, adoption, and community support.
+5. Dev Productivity and Reliability
+Using CNCF projects enables:
+    - CI/CD automation with tools like Argo
+    - Scalability with Kubernetes
+    - Observability with OpenTelemetry and Jaeger
+    - Resilience and failover with service meshes like Linkerd
+
+🧠 Learn More:
+
+- 🌐 [CNCF Projects Page](https://www.cncf.io/projects/)
+- 📊 [CNCF Cloud Native Landscape](https://landscape.cncf.io/)
+- 🏆 [CNCF Graduation Criteria](https://github.com/cncf/toc/blob/main/process/graduation_criteria.adoc)
+
+---
+
 # 👩‍💻 Notable Figures in Software Engineering
 
 A curated list of influential thinkers who shaped software architecture, Agile, and modern practices.
