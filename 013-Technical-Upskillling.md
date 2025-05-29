@@ -259,14 +259,54 @@ Using CNCF projects enables:
 
 ---
 
-# Protocols
+# Communication Protocols
+
+Comparing Communication Protocols in Web and Distributed Systems
+
+| Method / Style     | Analogy                          | What is it?                      | Message Delivery              | Direction              | Delivery Guarantee?    | Message Order? | Real-Time?         | Streaming?     | Best For                         |
+|--------------------|----------------------------------|----------------------------------|-------------------------------|------------------------|------------------------|----------------|---------------------|----------------|----------------------------------|
+| REST 📬            | Mailing a letter              | HTTP API style                   | Request/response over HTTP    | One-time request       | ✅ via TCP             | Yes            | ❌                  | No             | Web services, CRUD APIs          |
+| RPC 📞             | Calling a robot               | Remote command style             | Function-style over HTTP      | One-time or streaming  | ✅ via TCP             | Yes            | ⚠️ Some streaming   | Yes            | Microservices, internal APIs     |
+| **gRPC** ⚡         | Super-fast robot call          | Modern RPC over HTTP/2           | Binary messages over HTTP/2   | One-time or streaming  | ✅ via TCP             | Yes            | ✅ (with streams)   | ✅ Client / server / bidirectional | Microservices, low-latency comms |
+| WebSocket 🎧       | Walkie-talkie                  | Real-time 2-way channel           | Bidirectional data stream     | Full-duplex            | ✅ via TCP             | Yes            | ✅ Yes              | Yes            | Chat, games, live dashboards     |
+| AMQP 📦            | Conveyor belt                  | Message queue protocol           | Queued delivery via broker    | Asynchronous           | ✅ via broker + TCP    | Usually        | ⚠️ Not real-time     | No             | Background jobs, IoT, logs       |
+| TCP 🔌             | Road everything drives on      | Transport protocol                | Low-level packet delivery     | Two-way                | ✅ Built-in            | Yes            | ✅ Low-level        | Yes            | Moving any kind of data          |
+| SOAP 🧼            | Certified mail                 | XML-based enterprise API protocol | Request/response over HTTP    | One-time request       | ✅ via TCP             | Yes            | ❌                  | No             | Legacy systems, enterprise APIs  |
+| GraphQL 🧠         | Smart menu ordering            | Query language for APIs           | Query over HTTP               | One-time dynamic       | ✅ via TCP             | Yes            | ❌ (client refresh) | No             | Flexible frontends, modern APIs  |
+
+
+This table compares common communication styles used in modern systems — from traditional APIs to real-time messaging and transport-level protocols. It helps clarify what each one is, how it works, and where it’s best used.
+
+Fun Facts:
+
+- REST stands for Representational State Transfer, and is a design style (or architecture style) for building APIs over HTTP.
+- SOAP stands for Simple Object Access Protocol and is not "simple", requires a strict contract (WSDL = Web Services Description Language) 
+---
+
+# 🐳 Docker
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7e4bafe6-e0e8-457d-b4b5-bc0044e09ea7" alt="Docker overview" width="400"/>
+</p>
+
+Above is a diagram that lays out Docker’s core concepts, depicted below:
+
+- Docker Client: The user-facing CLI or GUI that you run commands with (e.g., docker build, docker run).
+- Docker Daemon: Listens for client requests, manages Docker objects (images, containers, volumes, networks).
+- Dockerfile: A declarative script defining how to build a Docker image layer by layer.
+- Images: Immutable, versioned templates built from Dockerfiles.
+- Containers: Running instances of images, isolated filesystem/processes.
+- Registry: (e.g., Docker Hub, self-hosted) A place to push/pull images.
+- Volumes & Networks:
+    - Volumes: Persistent storage for containers.
+    - Networks: Allow containers to communicate securely and flexibly.
 
 ---
 
 # Kubernetes (K8S)
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/258efc5b-6088-419e-97ef-93d29e81ba58" alt="Terraform overview" width="600"/>
+  <img src="https://github.com/user-attachments/assets/258efc5b-6088-419e-97ef-93d29e81ba58" alt="Terraform overview" width="400"/>
 </p>
 
 
