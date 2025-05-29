@@ -1,4 +1,4 @@
-# 🧠 [12-Factor App](https://12factor.net/) Cheat Sheet
+# 🧠 [12-Factor App](https://12factor.net/)
 
 A concise guide to building modern, portable, and cloud-native applications.
 
@@ -21,7 +21,7 @@ A concise guide to building modern, portable, and cloud-native applications.
 
 ---
 
-# 🧱 SOLID Principles Cheat Sheet
+# 🧱 SOLID Principles
 
 SOLID is a set of five design principles for writing maintainable, scalable, and robust object-oriented code.
 
@@ -117,7 +117,7 @@ public class NotificationService {
 
 ---
 
-# 🚀 DORA Metrics Cheat Sheet
+# 🚀 DORA Metrics
 
 **DORA (DevOps Research & Assessment)** metrics are industry-standard KPIs for measuring software delivery performance. They help assess **velocity**, **stability**, and **resilience** in modern DevOps teams.
 
@@ -158,7 +158,7 @@ public class NotificationService {
 
 ---
 
-# ⚡ Agile Manifesto Cheat Sheet
+# ⚡ Agile Manifesto
 
 The **Agile Manifesto** is a foundational document for Agile software development, created in 2001 by 17 software practitioners. It emphasizes individuals, working software, collaboration, and adaptability.
 
@@ -198,8 +198,7 @@ The **Agile Manifesto** is a foundational document for Agile software developmen
 
 ---
 
-# 🌐 CNCF Cheat Sheet
-
+# 🌐 CNCF
 The Cloud Native Computing Foundation (CNCF) is an open-source foundation under the Linux Foundation, created to support and promote cloud-native technologies.
 
 🧱 “Cloud native” refers to applications that are:
@@ -257,6 +256,60 @@ Using CNCF projects enables:
 - 🌐 [CNCF Projects Page](https://www.cncf.io/projects/)
 - 📊 [CNCF Cloud Native Landscape](https://landscape.cncf.io/)
 - 🏆 [CNCF Graduation Criteria](https://github.com/cncf/toc/blob/main/process/graduation_criteria.adoc)
+
+---
+
+# Protocols
+
+---
+
+# Kubernetes (K8S)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/258efc5b-6088-419e-97ef-93d29e81ba58" alt="Terraform overview" width="600"/>
+</p>
+
+
+Above is a visual overview of Kubernete's core components in one diagram, depicting: 
+
+- Control Plane
+    - API Server: The front door for all cluster commands.
+    - Scheduler: Assigns Pods to Nodes based on resource needs.
+    - Controller Manager: Ensures desired state (Deployments, ReplicaSets) matches reality.
+- Worker Nodes
+    - Kubelet: Agent that runs on each node, watches for Pod specs.
+    - Container Runtime: (e.g., containerd) Launches containers.
+    - Pods: The smallest deployable units, grouping one or more containers.
+- Key Resources
+    - Deployment: Declaratively manages Pods and ReplicaSets for rolling updates.
+    - Service: Stable network endpoint to expose Pods.
+    - Ingress: Rules for routing external HTTP(S) traffic.
+    - ConfigMaps & Secrets: Inject configuration data and sensitive info.
+    - Volumes: Persistent storage attached to Pods.
+
+---
+
+# Terraform
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/092af369-febe-44d3-a063-0595b7c9b457" alt="Terraform overview" width="600"/>
+</p>
+
+Above is a diagram illustrating Terraform’s core concepts, depicted below:
+
+- Terraform CLI: The command-line interface (`terraform init`, `plan`, `apply`) that reads your configuration.
+- `.tf` Files: Human-written HCL configuration declaring resources and modules.
+- Providers: Plugins that enable Terraform to manage different infrastructure platforms (AWS, Azure, Kubernetes, etc.).
+- Modules: Reusable, composable packages of `.tf` files to structure and share your infrastructure code.
+- State: The state file (`terraform.tfstate`) that tracks real-world resources and their attributes.
+- Backend: Where you store state (local, S3, Terraform Cloud) and how you manage locking and remote operations.
+- Resource Graph: Internal dependency graph Terraform builds to determine the correct order of operations.
+- Plan & Apply: Two-step execution—`plan` previews changes; `apply` makes them live.
+
+Learn More:
+
+- [YouTube: Terraform Basics](https://www.youtube.com/watch?v=_45W3Z8XWL4)
+- [YouTube: Using Terraform with Azure](https://www.youtube.com/watch?v=6oJzsBl_-so)
 
 ---
 
