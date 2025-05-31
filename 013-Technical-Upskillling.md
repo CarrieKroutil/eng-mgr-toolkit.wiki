@@ -259,28 +259,138 @@ Using CNCF projects enables:
 
 ---
 
+# 🌐 HTTP 
+
+HTTP vs HTTP/2 vs HTTP/3 — What’s the Difference?
+
+This guide explains how HTTP has evolved across major versions, comparing **HTTP/1.1**, **HTTP/2**, and **HTTP/3** in terms of performance, capabilities, and transport protocols.
+
+🔍 Version Overview:
+
+| Version      | Released | Transport Layer    | Key Improvements                                            | Use Today?       |
+|--------------|----------|--------------------|-------------------------------------------------------------|------------------|
+| **HTTP/1.1** | 1997     | **TCP**            | Keep-alive connections, chunked transfers                   | ✅ Still common   |
+| **HTTP/2**   | 2015     | **TCP**            | Multiplexing, header compression, binary framing, server push | ✅ Widely adopted |
+| **HTTP/3**   | 2022     | **QUIC over UDP**  | Eliminates TCP head-of-line blocking, encrypted by default   | 🚀 Growing fast   |
+
+📜 HTTP/1.1 – The Original Workhorse:
+
+- Based on **text-based** communication
+- One request per connection (slow)
+- Introduced:
+  - **Keep-alive** connections
+  - **Chunked transfer encoding**
+- **Problem**: suffers from **head-of-line blocking** — one slow request can delay others
+
+> 👴 Still widely used, especially in older systems and servers.
+
+⚡ HTTP/2 – Faster, Binary, Smarter:
+
+- Still uses **TCP**, but introduces:
+  - ✅ **Multiplexing**: multiple requests over one connection
+  - ✅ **HPACK**: header compression
+  - ✅ **Binary framing**: more efficient parsing
+  - ✅ **Server push**: send assets before client requests them
+- **Problem**: still suffers from TCP’s **head-of-line blocking**
+
+> 🏃 Faster than HTTP/1.1, and widely supported across modern browsers and servers.
+
+🚀 HTTP/3 – Built for Speed with QUIC:
+
+- Uses **QUIC**, a new protocol built on **UDP**
+- Key features:
+  - ✅ No head-of-line blocking (QUIC handles streams independently)
+  - ✅ Encrypted by default (uses **TLS 1.3**)
+  - ✅ Faster connection setup (**0-RTT handshake**)
+  - ✅ Resilient to network switching (e.g. Wi-Fi to mobile)
+
+> 🌐 Supported by Chrome, Firefox, Safari, Cloudflare, and modern CDN and browser stacks.
+
+🔁 Summary Comparison Table:
+
+| Feature                     | **HTTP/1.1**   | **HTTP/2**       | **HTTP/3**            |
+|-----------------------------|----------------|-------------------|------------------------|
+| **Transport Layer**         | TCP            | TCP               | **QUIC (over UDP)**    |
+| **Multiplexing**            | ❌ No          | ✅ Yes             | ✅ Yes                 |
+| **Header Compression**      | ❌ No          | ✅ HPACK           | ✅ QPACK               |
+| **Server Push**             | ❌ No          | ✅ Yes             | ⚠️ Limited             |
+| **Encryption Required**     | ❌ Optional    | ❌ Optional        | ✅ Always (TLS 1.3)     |
+| **Fixes HOL Blocking**      | ❌ No          | ❌ No (TCP-bound)  | ✅ Yes                 |
+| **Connection Speed**        | 🐢 Slow        | 🚀 Fast            | ⚡ Faster              |
+
+📚 Learn More:
+
+- [HTTP/2 Overview – Cloudflare](https://developers.cloudflare.com/http/http2/)
+- [HTTP/3 Overview – Cloudflare](https://developers.cloudflare.com/http/http3/)
+- [QUIC – Wikipedia](https://en.wikipedia.org/wiki/QUIC)
+- [IETF HTTP Working Group](https://httpwg.org/)
+
+---
+
 # Communication Protocols
 
-Comparing Communication Protocols in Web and Distributed Systems
+```mermaid
+graph TD
 
-| Method / Style     | Analogy                          | What is it?                      | Message Delivery              | Direction              | Delivery Guarantee?    | Message Order? | Real-Time?         | Streaming?     | Best For                         |
-|--------------------|----------------------------------|----------------------------------|-------------------------------|------------------------|------------------------|----------------|---------------------|----------------|----------------------------------|
-| REST 📬            | Mailing a letter              | HTTP API style                   | Request/response over HTTP    | One-time request       | ✅ via TCP             | Yes            | ❌                  | No             | Web services, CRUD APIs          |
-| RPC 📞             | Calling a robot               | Remote command style             | Function-style over HTTP      | One-time or streaming  | ✅ via TCP             | Yes            | ⚠️ Some streaming   | Yes            | Microservices, internal APIs     |
-| **gRPC** ⚡         | Super-fast robot call          | Modern RPC over HTTP/2           | Binary messages over HTTP/2   | One-time or streaming  | ✅ via TCP             | Yes            | ✅ (with streams)   | ✅ Client / server / bidirectional | Microservices, low-latency comms |
-| WebSocket 🎧       | Walkie-talkie                  | Real-time 2-way channel           | Bidirectional data stream     | Full-duplex            | ✅ via TCP             | Yes            | ✅ Yes              | Yes            | Chat, games, live dashboards     |
-| AMQP 📦            | Conveyor belt                  | Message queue protocol           | Queued delivery via broker    | Asynchronous           | ✅ via broker + TCP    | Usually        | ⚠️ Not real-time     | No             | Background jobs, IoT, logs       |
-| TCP 🔌             | Road everything drives on      | Transport protocol                | Low-level packet delivery     | Two-way                | ✅ Built-in            | Yes            | ✅ Low-level        | Yes            | Moving any kind of data          |
-| SOAP 🧼            | Certified mail                 | XML-based enterprise API protocol | Request/response over HTTP    | One-time request       | ✅ via TCP             | Yes            | ❌                  | No             | Legacy systems, enterprise APIs  |
-| GraphQL 🧠         | Smart menu ordering            | Query language for APIs           | Query over HTTP               | One-time dynamic       | ✅ via TCP             | Yes            | ❌ (client refresh) | No             | Flexible frontends, modern APIs  |
+  subgraph Web_API_Request_Response
+    HTTP
+    REST
+    SOAP
+    GraphQL
+  end
 
+  subgraph RPC_Service_to_Service
+    RPC
+    gRPC
+  end
+
+  subgraph RealTime_Streaming
+    WebSocket
+  end
+
+  subgraph Messaging_Queuing
+    AMQP
+  end
+
+  subgraph Transport_Layer
+    TCP
+    UDP
+  end
+
+  REST --> HTTP
+  SOAP --> HTTP
+  GraphQL --> HTTP
+  gRPC --> TCP
+  WebSocket --> TCP
+  AMQP --> TCP
+  HTTP --> TCP
+```
+
+Comparing Communication Protocols in Web and Distributed Systems:
+
+| Method / Style     | Analogy                          | What is it?                      | Message Delivery              | Direction              | Delivery Guarantee?    | Message Order? | Real-Time?         | Streaming?     | Best For                         | Stands For                        | Year |
+|--------------------|----------------------------------|----------------------------------|-------------------------------|------------------------|------------------------|----------------|---------------------|----------------|----------------------------------|-----------------------------------|------|
+| HTTP 🌍            | Sending a postcard 🌅             | Foundation of web communication  | Request/response              | One-time request       | ✅ via TCP             | Yes            | ❌                  | No             | Web browsers, basic APIs         | HyperText Transfer Protocol       | 1991 |
+| REST 📬            | Mailing a letter 📬              | HTTP API style                   | Request/response over HTTP    | One-time request       | ✅ via TCP             | Yes            | ❌                  | No             | Web services, CRUD APIs          | Representational State Transfer   | 2000 |
+| SOAP 🧼            | Certified mail 🧼                | XML-based enterprise API protocol | Request/response over HTTP    | One-time request       | ✅ via TCP             | Yes            | ❌                  | No             | Legacy systems, enterprise APIs  | Simple Object Access Protocol     | 1998 |
+| GraphQL 🧠         | Smart menu ordering 🧠           | Query language for APIs           | Query over HTTP               | One-time dynamic       | ✅ via TCP             | Yes            | ❌ (client refresh) | No             | Flexible frontends, modern APIs  | Graph Query Language              | 2015 |
+| RPC 📞             | Calling a robot 📞               | Remote command style             | Function-style over HTTP      | One-time or streaming  | ✅ via TCP             | Yes            | ⚠️ Some streaming   | Yes            | Microservices, internal APIs     | Remote Procedure Call             | 1984 |
+| gRPC ⚡            | Super-fast robot call ⚡          | Modern RPC over HTTP/2           | Binary messages over HTTP/2   | One-time or streaming  | ✅ via TCP             | Yes            | ✅ (with streams)   | ✅ Client/server/bidirectional | Microservices, low-latency comms | gRPC Remote Procedure Call        | 2015 |
+| WebSocket 🎧       | Walkie-talkie 🎧                 | Real-time 2-way channel           | Bidirectional data stream     | Full-duplex            | ✅ via TCP             | Yes            | ✅ Yes              | Yes            | Chat, games, live dashboards     | WebSocket Protocol                | 2011 |
+| AMQP 📦            | Conveyor belt 📦                 | Message queue protocol           | Queued delivery via broker    | Asynchronous           | ✅ via broker + TCP    | Usually        | ⚠️ Not real-time     | No             | Background jobs, IoT, logs       | Advanced Message Queuing Protocol | 2003 |
+| TCP 🔌             | Road everything drives on 🔌     | Transport protocol                | Low-level packet delivery     | Two-way                | ✅ Built-in            | Yes            | ✅ Low-level        | Yes            | Moving any kind of data          | Transmission Control Protocol     | 1974 |
+| UDP 🛴             | Scooter tossing notes 🛴         | Lightweight, unreliable protocol | Unreliable packet delivery    | One-way (fire-and-forget) | ❌ No              | ❌ No         | ✅ Super fast       | No             | Games, video, voice, IoT         | User Datagram Protocol            | 1980 |
 
 This table compares common communication styles used in modern systems — from traditional APIs to real-time messaging and transport-level protocols. It helps clarify what each one is, how it works, and where it’s best used.
 
-Fun Facts:
+🔄 **Communication Direction Modes in Web Protocols:**
 
-- REST stands for Representational State Transfer, and is a design style (or architecture style) for building APIs over HTTP.
-- SOAP stands for Simple Object Access Protocol and is not "simple", requires a strict contract (WSDL = Web Services Description Language) 
+| Duplex Mode     | Meaning                            | Real-World Analogy          | Example Protocols/Tech     | Notes                                                                 |
+|------------------|-------------------------------------|------------------------------|-----------------------------|-----------------------------------------------------------------------|
+| **Simplex**      | One-way communication only          | TV broadcast                 | HTTP, REST, SOAP           | Client sends request, server responds — no continuous conversation.  |
+| **Half-duplex**  | Two-way, but only one side at a time| Walkie-talkie                | Some legacy polling systems | Each side waits for the other to finish before replying.              |
+| **Full-duplex**  | Two-way, simultaneous communication | Phone call, video chat       | WebSocket, gRPC streaming, SignalR | Both client and server can send messages at the same time.            |
+
 ---
 
 # 🐳 Docker
