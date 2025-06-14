@@ -26,4 +26,11 @@ What are some great resources to learn how to be a great leader?
 - [PlatoHQ](https://www.platohq.com) offers great [events](https://www.platohq.com/events) and [mentorship](https://www.platohq.com/mentors) opportunities, plus [free resources](https://www.platohq.com/resources) to learn more.
 - Formal online programs to consider - [Engineering Leadership: Cornell Certificate Program](https://ecornell.cornell.edu/certificates/leadership-and-strategic-management/engineering-leadership)
 - LinkedIn Learning is a fantastic resource.
-- GitLab has a great new manager upskilling space in their public handbook.
+- GitLab has a great manager upskilling pages in their public handbook:
+    - [Transitioning to a manager role](https://handbook.gitlab.com/handbook/people-group/learning-and-development/manager-development/)
+    - [Work of a manager](https://handbook.gitlab.com/handbook/engineering/training/em-role/work_of_a_manager/)
+    - [Being a great remote manager](https://handbook.gitlab.com/handbook/company/culture/all-remote/being-a-great-remote-manager/)
+    - [High performing teams](https://handbook.gitlab.com/handbook/people-group/learning-and-development/manager-development/high-performing-teams/)
+    - Book recommendation/review of [High Output Management](https://handbook.gitlab.com/handbook/leadership/high-output-management/)
+    - Help ICs shift to a growth mindset (from fixed mindset) via [Career Development](https://handbook.gitlab.com/handbook/people-group/learning-and-development/career-development/)
+    - [Learning and Development](https://handbook.gitlab.com/handbook/people-group/learning-and-development/)
