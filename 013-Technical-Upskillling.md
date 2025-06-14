@@ -117,7 +117,7 @@ public class NotificationService {
 
 ---
 
-# Design Patterns 
+# 🧩 Design Patterns 
 
 **What Are Design Patterns?**
 - **Design patterns** are proven, reusable solutions to common problems that occur in software design. They aren’t blueprints you can copy-and-paste, but templates for how to structure your code to solve a particular type of problem in a maintainable, flexible way.
