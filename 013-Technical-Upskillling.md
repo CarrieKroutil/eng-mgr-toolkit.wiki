@@ -1,3 +1,11 @@
+# Julia Evans
+
+Julia Evans is an inspiring and interesting tech leader that excels at teaching topics in a bite size way using zines. She has also written a ton of blog posts and given talks worth checking out! [jvns.ca](https://jvns.ca/) --> [talks here](https://jvns.ca/talks/).
+
+## Wizardzines
+
+Check out Julia's [wizardzines](https://wizardzines.com) site for an extensive list of zines to learn technical topics, so fun!!
+
 # 🧠 [12-Factor App](https://12factor.net/)
 
 A concise guide to building modern, portable, and cloud-native applications.
