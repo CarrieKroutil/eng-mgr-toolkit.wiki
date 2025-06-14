@@ -128,9 +128,10 @@ Select All Matches:
 
 # Git
 
-Git Cheat Sheet - check the PDF out here: https://lnkd.in/dNANiMTR by [Julia Evans](https://www.linkedin.com/in/jvans/)
-
+Git Cheat Sheet:
 ![image](https://github.com/user-attachments/assets/170f9e06-5c5f-469d-be9d-4e7e05e28a2b)
+
+Image source: [PDF here](https://wizardzines.com/git-cheat-sheet.pdf) from [Wizardzines](https://wizardzines.com/) | Author: [Julia Evans](https://www.linkedin.com/in/jvans/)
 
 # Training Tools
 
