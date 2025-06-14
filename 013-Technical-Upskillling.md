@@ -117,6 +117,68 @@ public class NotificationService {
 
 ---
 
+# Design Patterns 
+
+**What Are Design Patterns?**
+- **Design patterns** are proven, reusable solutions to common problems that occur in software design. They aren’t blueprints you can copy-and-paste, but templates for how to structure your code to solve a particular type of problem in a maintainable, flexible way.
+
+**Where did they come from?**
+- The **Gang of Four** (GoF) are four authors who coined and popularized the classic set of 23 object-oriented design patterns in their 1994 book, [Design Patterns](https://www.amazon.com/Design-Patterns-Elements-Reusable-Object-Oriented/dp/0201633612). 
+- Learn more: [Wikipedia — Gang of Four design patterns](https://en.wikipedia.org/wiki/Design_Patterns#The_%22Gang_of_Four%22)
+
+**Why Use Them?**
+- **Consistency:** Teams speak a common “pattern” language.
+- **Maintainability:** Encapsulate varying behavior and simplify future changes.
+- **Scalability:** Promote loosely-coupled, well-organized code.
+- **Best Practices:** Leverage decades of collective experience.
+
+**Design Pattern Categories:**
+1. **Creational** (object creation)
+2. **Structural** (object composition)
+3. **Behavioral** (object interaction)
+
+Selecting the correct design pattern in software engineering is crucial for effective problem-solving. Let's learn more!
+
+**1. Creational Patterns**
+
+| Pattern | Definition | Example |
+|---|---|---|
+| [Singleton](https://refactoring.guru/design-patterns/singleton) | Ensure only one instance exists and is globally accessible. | A single `Logger` instance. |
+| [Factory Method](https://refactoring.guru/design-patterns/factory-method) | Let subclasses decide which class to instantiate. | Creating MySQL or PostgreSQL connections based on config. |
+| [Abstract Factory](https://refactoring.guru/design-patterns/abstract-factory) | Provide an interface for creating families of related objects without specifying concrete classes. | `UIFactory` producing Windows or Mac controls. |
+| [Builder](https://refactoring.guru/design-patterns/builder) | Construct a complex object step by step. | Building a `House` with optional features. |
+| [Prototype](https://refactoring.guru/design-patterns/prototype) | Create new objects by cloning a prototype instance. | Duplicating a document template. |
+
+**2. Structural Patterns**
+
+| Pattern | Definition | Example |
+|---|---|---|
+| [Adapter](https://refactoring.guru/design-patterns/adapter) | Convert one interface into another clients expect. | Wrapping a legacy payment API to match your interface. |
+| [Composite](https://refactoring.guru/design-patterns/composite) | Treat individual objects and compositions uniformly. | File system directories and files in a tree. |
+| [Proxy](https://refactoring.guru/design-patterns/proxy) | Control access to an object or defer its full initialization. | Lazy-loading a high-resolution image. |
+| [Decorator](https://refactoring.guru/design-patterns/decorator) | Add responsibilities to objects dynamically. | Adding encryption to a data stream. |
+| [Bridge](https://refactoring.guru/design-patterns/bridge) | Decouple an abstraction from its implementation. | Separating UI code from platform-specific drawing APIs. |
+
+**3. Behavioral Patterns**
+
+| Pattern | Definition | Example |
+|---|---|---|
+| [Strategy](https://refactoring.guru/design-patterns/strategy) | Encapsulate interchangeable algorithms and make them interchangeable. | Selecting between quicksort or mergesort at runtime. |
+| [Observer](https://refactoring.guru/design-patterns/observer) | Notify dependent objects when an object’s state changes. | UI components updating when data models change. |
+| [Command](https://refactoring.guru/design-patterns/command) | Encapsulate a request as an object to parameterize clients with queues or support undo. | Undo/redo actions in a text editor. |
+| [State](https://refactoring.guru/design-patterns/state) | Alter an object’s behavior when its internal state changes. | Vending machine switching between “Waiting” and “Dispensing” states. |
+| [Template Method](https://refactoring.guru/design-patterns/template-method) | Define the skeleton of an algorithm, deferring steps to subclasses. | A test framework’s setup/teardown sequence. |
+
+
+How to select a design pattern:
+![image](https://github.com/user-attachments/assets/9ec88eb1-7ff1-4189-bf3b-999c12a02e47)
+
+Image source: [this LinkedIn post](https://www.linkedin.com/posts/milanmilanovic_technology-softwareengineering-programming-activity-7335553363557679104-vsOJ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAC6k4YBcBB2L7UNTKFJVbji1hi0SdK-jP4).
+
+**See a complete catalog with lots of pictures of all the classic GoF patterns (and more) here:**  [Refactoring.Guru — Design Patterns Catalog](https://refactoring.guru/design-patterns/catalog).  
+
+---
+
 # 🚀 DORA Metrics
 
 **DORA (DevOps Research & Assessment)** metrics are industry-standard KPIs for measuring software delivery performance. They help assess **velocity**, **stability**, and **resilience** in modern DevOps teams.
