@@ -131,3 +131,18 @@ Select All Matches:
 Git Cheat Sheet - check the PDF out here: https://lnkd.in/dNANiMTR by [Julia Evans](https://www.linkedin.com/in/jvans/)
 
 ![image](https://github.com/user-attachments/assets/170f9e06-5c5f-469d-be9d-4e7e05e28a2b)
+
+# Training Tools
+
+When upskilling others, reference [GitLab's Learning & Development](https://handbook.gitlab.com/handbook/people-group/learning-and-development) and their [Learning Content Accessibility Guidelines](https://handbook.gitlab.com/handbook/legal/ethics-compliance-program/learning-content-accessibility-guidelines/).
+
+Find the right tool for the job, consider below list for some content creation tools:
+
+| Tool | Purpose |
+| --- | --- |
+| [Powtoon](https://www.powtoon.com) | Video Creation |
+| [LucidChart](https://www.lucidchart.com) | Interactive Diagrams |
+| [Canva](https://www.canva.com) | Image and infographic creation |
+| [Articulate Rise 360](https://articulate.com/360/rise) | Course Authoring |
+| [Genial.ly](https://genial.ly) | Create Interactive Images |
+| [Mentimeter](https://www.mentimeter.com/) or [Kahoot](https://kahoot.com/) | Stimulate interactivity during sync meetings |
