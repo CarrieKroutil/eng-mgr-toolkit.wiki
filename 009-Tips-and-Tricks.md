@@ -125,3 +125,9 @@ Select All Matches:
 - Hold down the Alt (Windows/Linux) or Option (Mac) key.
 - Drag your mouse to create a vertical box selection.
 - Type to edit all lines within the selection.
+
+# Git
+
+Git Cheat Sheet - check the PDF out here: https://lnkd.in/dNANiMTR by [Julia Evans](https://www.linkedin.com/in/jvans/)
+
+![image](https://github.com/user-attachments/assets/170f9e06-5c5f-469d-be9d-4e7e05e28a2b)
