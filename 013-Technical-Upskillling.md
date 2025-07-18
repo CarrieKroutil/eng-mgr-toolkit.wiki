@@ -1,10 +1,34 @@
-# Julia Evans
+# 😍 Julia Evans
 
 Julia Evans is an inspiring and interesting tech leader that excels at teaching topics in a bite size way using zines. She has also written a ton of blog posts and given talks worth checking out! [jvns.ca](https://jvns.ca/) --> [talks here](https://jvns.ca/talks/).
 
 ## Wizardzines
 
 Check out Julia's [wizardzines](https://wizardzines.com) site for an extensive list of zines to learn technical topics, so fun!!
+
+# 🧙 Software Architecture Styles
+
+Software architecture styles are the foundational blueprints for constructing various software systems, ensuring they meet specific requirements and quality attributes.
+
+The proper architecture keeps software aligned with your goals, ready for change, and resilient as technology and user needs evolve.
+
+Here are the most common styles:
+
+1. 𝗠𝗼𝗻𝗼𝗹𝗶𝘁𝗵𝗶𝗰. Builds the entire application as a single unit, where all functionalities and components are managed and served from one place.
+1. 𝗦𝗲𝗿𝘃𝗶𝗰𝗲-𝗢𝗿𝗶𝗲𝗻𝘁𝗲𝗱 (𝗦𝗢𝗔). Divides a system into individual services, each providing specific functionalities and allowing them to communicate and interact, promoting reusability and easier management of each service independently.
+1. 𝗖𝗼𝗺𝗽𝗼𝗻𝗲𝗻𝘁-𝗕𝗮𝘀𝗲𝗱. The software is built using different modular components, each providing a specific functionality, and these components can be easily replaced, updated, or modified without affecting the entire system.
+1. 𝗗𝗶𝘀𝘁𝗿𝗶𝗯𝘂𝘁𝗲𝗱 𝗦𝘆𝘀𝘁𝗲𝗺𝘀. Divides and manages the software components across multiple machines or networks to provide a unified service, enhancing scalability and reliability.
+1. 𝗘𝘃𝗲𝗻𝘁-𝗗𝗿𝗶𝘃𝗲𝗻. Designed to respond to events or messages, where components perform actions in response to receiving specific notifications, making the system reactive and capable of handling asynchronous operations.
+1. 𝗜𝗻𝘁𝗲𝗿𝗽𝗿𝗲𝘁𝗲𝗿. It involves translating high-level code into machine code line by line, executing it directly rather than compiling it first, which provides flexibility but often comes at the cost of performance.
+1. 𝗗𝗮𝘁𝗮-𝗰𝗲𝗻𝘁𝗿𝗶𝗰. Prioritizes the management and utilization of data, ensuring that data integrity, storage, and retrieval are optimized and the system’s functionalities are built around efficient data processing.
+
+Each architectural style offers unique advantages and may be chosen based on the specific needs, challenges, and context of the software being developed.
+
+_______
+[LinkedIn post here](https://www.linkedin.com/posts/milanmilanovic_technology-softwareengineering-programming-activity-7350411302520946688-swWJ) Subscribe to [Dr Milan Milanović](https://www.linkedin.com/in/milanmilanovic?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAC60lcBKfZlzaG-ANOWfpqXrwps720RKpc)'s weekly newsletter to get this image in full resolution. To join, tap the "Subscribe to newsletter" link in his bio.
+
+<img width="1280" height="1538" alt="image" src="https://github.com/user-attachments/assets/5f31e381-cb53-427f-90e6-0ae22cfe4f10" />
+([image source](https://media.licdn.com/dms/image/v2/D4D22AQEFHx6TbbM8Kg/feedshare-shrink_1280/B4DZffO_2XGYAo-/0/1751796941439?e=1755734400&v=beta&t=iVDN9w08j971-Wpdk0BKLLF48gzXjGDX0AG8vxgxJms))
 
 # 🧠 [12-Factor App](https://12factor.net/)
 
