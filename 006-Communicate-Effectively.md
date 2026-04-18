@@ -17,6 +17,26 @@ Be emotionally and intellectually curious about others and how they take things 
 
 If others understand you and you understand other's personality type, talents, and goals in life - then you'll understand how to communicate to them for **impact**.  
 
+# How to push back
+
+13 ways to push back, without seeming difficult:
+
+1. "That's a thoughtful take, could I share another perspective?" ↳Open and collaborative
+2. "Can you talk me through how you're thinking about this?" ↳Shows that you value their thought process
+3. "I think we're working toward the same outcome, but I'd take a different path" ↳Highlights shared goals
+4. "I'm with you on X, where my view changes is Y" ↳Begins by pointing out common ground
+5. "What if we viewed it from another angle?" ↳Keeps the tone open and curious
+6. "How about we test both options and compare what happens?" ↳Centers on results instead of personalities
+7. "Would you be open to me challenging that assumption?" ↳Frames it as helpful inquiry
+8. "I understand your point, in my experience it's played out differently" ↳Roots the disagreement in personal observation
+9. "I'm not fully there yet, could we walk through the logic together?" ↳Encourages joint problem-solving 
+10. "It seems like we may be prioritizing different things, should we clarify that first?" ↳Refocuses the discussion on alignment
+11. "I hear what you're saying, and I look at it another way" ↳Acknowledges before disagreeing
+12. "That's a fair point, my concern is..." ↳Affirms while adding nuance
+13. "I'm not sure this is the strongest direction, mind if I explain why?" ↳Starts a productive dialogue
+
+[Source link](https://www.linkedin.com/posts/george-stern_13-ways-to-push-back-without-seeming-difficult-activity-7451239361179951104-Fef6/)
+
 # How to Address Conflict
 
 With **grace** and **trust**, you can use emotion and some frustration as the accelerator to clarity.
