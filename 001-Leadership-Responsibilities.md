@@ -13,9 +13,9 @@ What does an engineering leader do? More specifically, what is an engineering ma
 At a high level, it includes the following:
 
 - **Managing individuals** including 1:1s, onboarding, and delivering feedback.
-- **Performance management** including dealing with underperformers and building high-performance teams.
-- **Recruitment and hiring** including diversity, bias reduction, and resume screening.
-- **Managing team execution** including shipping complex projects, balancing tech debt and feature development, and OKRs.
+- **Performance management** including dealing with under performers and building high-performance teams.
+- **Recruitment and hiring** including resume screening without bias and inclusive interviewing.
+- **Managing team execution** including shipping features while balancing tech debt against business impact.
 - **Cross-functional collaboration** including conflict resolution, technical communication, and driving alignment.
 
 What are some great resources to learn how to be a great leader?
